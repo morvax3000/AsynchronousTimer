@@ -14,6 +14,7 @@ int timeLeft = timer.getTimeOut(uuid); //Returns the period left before a timeou
 timer.stop() //stop the timer
 ```
 Here are some example usages of the tool:
+
 ```java
 private synchronized void increment() {
 		time++;
@@ -24,5 +25,5 @@ private synchronized void increment() {
 		}
 	}
 ```
-In this example, i modified the increment method to broadcast the countdown before timeout. This can act as a respawn timer for instance!
+*In this example, i modified the increment method to broadcast the countdown before timeout. This can act as a respawn timer for instance!*
 
