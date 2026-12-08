@@ -9,6 +9,7 @@ import org.bukkit.plugin.Plugin;
 import org.bukkit.scheduler.BukkitTask;
 
 public class AsynchronousTimer {
+	//hi
 	private volatile long time;
 	private final Map<UUID, Long> players;
 	private Plugin plugin;
