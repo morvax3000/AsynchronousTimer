@@ -18,7 +18,7 @@ Here are some example usages of the tool:
 ```java
 private synchronized void increment() {
 		time++;
-		Bukkit.getOnlinePlayers().forEach(player -> TitleUtil.sendTitle(player, String.format(Locale.US, "%.3f", players.get(player.getUniqueId()) / 1000.0), 0, 0, 0));
+		players.keySet().forEach(uuid -> TitleUtil.sendTitle(Bukkit.getPlayer(uuid), String.format(Locale.US, "%.3f", (players.get(uuid) - time) / 20.0), 0, 5, 0));
 		players.values().removeIf(timeout -> timeout <= time);
 		if(players.isEmpty()) {
 			time = 0;
