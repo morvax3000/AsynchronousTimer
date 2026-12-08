@@ -13,3 +13,16 @@ int timeLeft = timer.getTimeOut(uuid); //Returns the period left before a timeou
 
 timer.stop() //stop the timer
 ```
+Here are some example usages of the tool:
+```java
+private synchronized void increment() {
+		time++;
+		Bukkit.getOnlinePlayers().forEach(player -> TitleUtil.sendTitle(player, String.format(Locale.US, "%.3f", players.get(player.getUniqueId()) / 1000.0), 0, 0, 0));
+		players.values().removeIf(timeout -> timeout <= time);
+		if(players.isEmpty()) {
+			time = 0;
+		}
+	}
+```
+In this example, i modified the increment method to broadcast the countdown before timeout. This can act as a respawn timer for instance!
+
